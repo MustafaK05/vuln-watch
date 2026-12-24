@@ -1,0 +1,9 @@
+asset,vendor,product,internet_facing
+Staff laptops,Microsoft,Windows,no
+Office suite,Microsoft,Office,no
+Mail server,Microsoft,Exchange Server,yes
+Web browser,Google,Chromium,no
+VPN firewall,Fortinet,FortiOS,yes
+Virtualization,VMware,vCenter Server,no
+Linux servers,Linux,Kernel,no
+Intranet web server,Apache,Tomcat,no
