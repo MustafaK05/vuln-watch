@@ -1,6 +1,6 @@
 # Vulnerability watch report
 
-Date: 2026-12-23. Covers vulnerabilities CISA added in the last 90 days.
+Date: 2026-12-24. Covers vulnerabilities CISA added in the last 90 days.
 
 **10 matches:** 0 P1, 3 P2, 7 P3
 
